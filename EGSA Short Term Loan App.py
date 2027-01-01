@@ -143,7 +143,7 @@ if st.session_state.data_source:
 
         valid_types = [
             f"level_{i}"
-            for i in range(1,7)
+            for i in range(1,9)
         ]
 
 
